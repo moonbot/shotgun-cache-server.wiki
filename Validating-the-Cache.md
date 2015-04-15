@@ -1,6 +1,6 @@
 Validating the cache can be performed in two ways
 - Count Validation
-- Data Validation
+- Field Validation
 
 NOTE: Any EventLogEntry's recorded during data/count retrieval is factored in.  
 This fixes the potential loopholes created by the limitation of not being able to load data from a snapshotted point in time.
@@ -22,25 +22,25 @@ You can supply specific entity types to check separated by spaces
 $ shotgunCache validate-counts Asset Shot
 ```
 
-## Data Validation
-This is a much heavier process, and can take a lot longer.  
+## Field Validation
+This Field a much heavier process, and can take a lot longer.  
 This will retrieve data for a list of fields from both Shotgun and the cache and compare them.    
 Also, this reports any missing entities per entity ID.  
-Where `validate-counts` only compares the total entity counts, `validate-data` will make sure ID's actually match as well.
+Where `validate-counts` only compares the total entity counts, `validate-fields` will make sure ID's actually match as well.
 
 By default, only the `type` and `id` fields are validated for all entities that should be cached per entity type.
 ```
-$ shotgunCache validate-data Asset
+$ shotgunCache validate-fields Asset
 ```
 
 You can specify which fields to validate by passing a comma separated list of fields (no spaces).
 ```
-$ shotgunCache validate-data Asset --fields code,user
+$ shotgunCache validate-fields Asset --fields code,user
 ```
 
 You can also provide a list of filters.  
 These will be combined with the existing cache filters for each entity.
 ```
-$ shotgunCache validate-data Asset --filters '[["id", "between", (2000,4000)]]'
+$ shotgunCache validate-fields Asset --filters '[["id", "between", (2000,4000)]]'
 ```
 
