@@ -1,6 +1,5 @@
 # Entity Config
 
-## What are they
 Entity Config files defines all the settings on a per entity basis for how data is stored in the local caching layer.
 
 This includes:
