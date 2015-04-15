@@ -2,7 +2,7 @@ Validating the cache can be performed in two ways
 - Count Validation
 - Data Validation
 
-NOTE: Any EventLogEntry's recorded during data/count retrieval is factored into the validation.  
+NOTE: Any EventLogEntry's recorded during data/count retrieval is factored in.  
 This fixes the potential loopholes created by the limitation of not being able to load data from a snapshotted point in time.
 
 
