@@ -1,6 +1,4 @@
-# Entity Config
-
-Entity Config files defines all the settings on a per entity basis for how data is stored in the local caching layer.
+Entity Config files defines all the settings on a per entity basis for how data is stored in the local caching layer.  They are just json dictionaries saved to a file.
 
 This includes:
 - Which fields to store
